@@ -4,69 +4,165 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile</title>
-    <link rel="stylesheet" href="Style.css"> 
+    <title>Profile - Cahyadi Prasetyo</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <script src="https://kit.fontawesome.com/e632a4a2d6.js" crossorigin="anonymous"></script>
 </head>
-<body>
+<body class="min-h-screen gradient-bg font-quicksand">
     <!-- Header -->
-    <header>
-        <h1>Biodata</h1>
-        <p>Cahyadi Prasetyo XI RPL</p>
-    </header>
-    <!-- nav -->
-    <nav>
-        <ul>
-            <li><a href="index.html">Beranda</a></li>
-            <li><a href="index2.html">Profile</a></li>
-        </ul>
-    </nav>
-    <main>
-    <!-- Sidebar -->
-    <div class="foto">
-        <img src="Gambar/WhatsApp Image 2021-11-20 at 12.53.40.jpeg">
-    </div>
-    <div class="main-biodata">
-        <table>
-            <tr>
-                <td>Nama </td>
-                <td>: Cahyadi Prasetyo</td>
-            </tr>
-            <tr>
-                <td>Status </td>
-                <td>: Mahasiswa </td>
-            </tr>
-            <tr>
-                <td>Prodi </td>
-                <td>: Teknik Informatika</td>
-            </tr>
-            <tr>
-                <td>Moto Hidup</td>
-                <td>: 1. Jika kita tidak mengoreksi masa lalu Maka Kita Tidak Akan Pernah Bisa Maju<br>
-                    : 2. Kalau tak mau dinilai dari penampilan maka jangan berpenampilan seperti itu</td>
-            </tr>
-        </table>
-        <hr>
-        <div class="sosmed">
-            <table>
-            <tr>
-               <td><i class="fab fa-whatsapp"></i></td>
-               <td><a href="https://web.whatsapp.com/" target="_blank">085835602774</a></td>
-            </tr>
-            <tr>
-                <td><i class="fas fa-envelope"></i></td>
-                <td><a href="https://mail.google.com" target="_blank">chdprasetyo@gmail.com</a></td>
-            </tr>
-             <tr>
-                <td><i class="fab fa-facebook"></i></td>
-                <td><a href="https://facebook.com" target="_blank">CahyadiPrasetyo</a></td>
-              </tr> 
-              <tr>
-                <td><i class='bx bxl-instagram'></i></td>
-                 <td><a href="https://www.instagram.com/" target="_blank">cahyadi_p24</a></td>
-            </table>
+    <header class="text-center bg-gray-900/90 backdrop-blur-sm text-white py-8 px-4 shadow-2xl animate-fade-in">
+        <div class="container mx-auto max-w-4xl">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 text-gradient animate-bounce-gentle">
+                Biodata
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 font-light">Cahyadi Prasetyo XI RPL</p>
+            <div class="w-24 h-1 bg-gradient-to-r from-primary-400 to-accent-400 mx-auto mt-4 rounded-full"></div>
         </div>
-    </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-accent-600/90 backdrop-blur-sm shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto max-w-4xl">
+            <ul class="flex justify-center py-4 px-4 space-x-4">
+                <li>
+                    <a href="index.html" 
+                       class="text-white font-medium px-6 py-3 rounded-lg transition-all duration-300 hover:bg-white/20 hover:scale-105 hover:shadow-lg transform">
+                        🏠 Beranda
+                    </a>
+                </li>
+                <li>
+                    <a href="index2.html" 
+                       class="text-white font-medium px-6 py-3 rounded-lg transition-all duration-300 hover:bg-white/20 hover:scale-105 hover:shadow-lg transform bg-white/20">
+                        👤 Profile
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto max-w-7xl px-4 py-8">
+        <div class="flex flex-col lg:flex-row gap-8 lg:gap-12">
+            
+            <!-- Profile Photo -->
+            <div class="lg:w-1/3 animate-slide-up">
+                <div class="card-modern p-8 text-center">
+                    <div class="relative mb-6">
+                        <img src="Gambar/WhatsApp Image 2021-11-20 at 12.53.40.jpeg" 
+                             alt="Cahyadi Prasetyo" 
+                             class="w-48 h-48 mx-auto rounded-full object-cover border-4 border-white/30 shadow-2xl transform transition-transform duration-300 hover:scale-110">
+                        <div class="absolute -bottom-2 -right-2 w-8 h-8 bg-green-500 rounded-full border-4 border-white animate-pulse"></div>
+                    </div>
+                    <h2 class="text-2xl font-bold text-white mb-2">Cahyadi Prasetyo</h2>
+                    <p class="text-accent-300 text-lg">Mahasiswa Teknik Informatika</p>
+                </div>
+            </div>
+
+            <!-- Biodata Information -->
+            <div class="lg:w-2/3 animate-slide-up" style="animation-delay: 0.2s;">
+                <div class="card-modern p-6 md:p-8">
+                    <h3 class="text-2xl md:text-3xl font-bold text-white mb-8">
+                        📋 Personal Information
+                    </h3>
+                    
+                    <!-- Info Cards -->
+                    <div class="space-y-4 mb-8">
+                        <div class="bg-white/10 rounded-xl p-4 backdrop-blur-sm border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            <div class="flex flex-col md:flex-row md:items-center">
+                                <span class="text-primary-300 font-semibold md:w-32">Nama</span>
+                                <span class="text-white text-lg">: Cahyadi Prasetyo</span>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white/10 rounded-xl p-4 backdrop-blur-sm border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            <div class="flex flex-col md:flex-row md:items-center">
+                                <span class="text-primary-300 font-semibold md:w-32">Status</span>
+                                <span class="text-white text-lg">: Mahasiswa</span>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white/10 rounded-xl p-4 backdrop-blur-sm border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            <div class="flex flex-col md:flex-row md:items-center">
+                                <span class="text-primary-300 font-semibold md:w-32">Prodi</span>
+                                <span class="text-white text-lg">: Teknik Informatika</span>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white/10 rounded-xl p-4 backdrop-blur-sm border border-white/20 hover:bg-white/20 transition-all duration-300">
+                            <div class="flex flex-col md:flex-row md:items-start">
+                                <span class="text-primary-300 font-semibold md:w-32 mb-2 md:mb-0">Moto Hidup</span>
+                                <div class="text-white text-lg">
+                                    <p class="mb-2">: 1. Jika kita tidak mengoreksi masa lalu Maka Kita Tidak Akan Pernah Bisa Maju</p>
+                                    <p>: 2. Kalau tak mau dinilai dari penampilan maka jangan berpenampilan seperti itu</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Divider -->
+                    <div class="w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent my-8"></div>
+
+                    <!-- Social Media -->
+                    <div>
+                        <h4 class="text-xl font-bold text-white mb-6 flex items-center">
+                            🌐 Connect with Me
+                        </h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            
+                            <!-- WhatsApp -->
+                            <a href="https://web.whatsapp.com/" target="_blank" 
+                               class="flex items-center p-4 bg-green-600/20 rounded-xl backdrop-blur-sm border border-green-500/30 hover:bg-green-600/30 transition-all duration-300 transform hover:scale-105 group">
+                                <i class="fab fa-whatsapp text-2xl text-green-400 mr-4 group-hover:animate-bounce"></i>
+                                <span class="text-white font-medium">085835602774</span>
+                            </a>
+                            
+                            <!-- Email -->
+                            <a href="https://mail.google.com" target="_blank"
+                               class="flex items-center p-4 bg-red-600/20 rounded-xl backdrop-blur-sm border border-red-500/30 hover:bg-red-600/30 transition-all duration-300 transform hover:scale-105 group">
+                                <i class="fas fa-envelope text-2xl text-red-400 mr-4 group-hover:animate-bounce"></i>
+                                <span class="text-white font-medium">chdprasetyo@gmail.com</span>
+                            </a>
+                            
+                            <!-- Facebook -->
+                            <a href="https://facebook.com" target="_blank"
+                               class="flex items-center p-4 bg-blue-600/20 rounded-xl backdrop-blur-sm border border-blue-500/30 hover:bg-blue-600/30 transition-all duration-300 transform hover:scale-105 group">
+                                <i class="fab fa-facebook text-2xl text-blue-400 mr-4 group-hover:animate-bounce"></i>
+                                <span class="text-white font-medium">CahyadiPrasetyo</span>
+                            </a>
+                            
+                            <!-- Instagram -->
+                            <a href="https://www.instagram.com/" target="_blank"
+                               class="flex items-center p-4 bg-pink-600/20 rounded-xl backdrop-blur-sm border border-pink-500/30 hover:bg-pink-600/30 transition-all duration-300 transform hover:scale-105 group">
+                                <i class="fab fa-instagram text-2xl text-pink-400 mr-4 group-hover:animate-bounce"></i>
+                                <span class="text-white font-medium">cahyadi_p24</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900/90 backdrop-blur-sm text-center py-8 px-4 mt-16 border-t border-white/10">
+        <div class="container mx-auto max-w-4xl">
+            <p class="text-gray-300 text-lg">
+                Created with 💜 by <span class="text-gradient font-semibold">Cahyadi Prasetyo</span>
+            </p>
+            <p class="text-gray-500 text-sm mt-2">
+                © 2024 - Modernized with Tailwind CSS
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button for Mobile -->
+    <div class="fixed bottom-6 right-6 lg:hidden">
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" 
+                class="bg-primary-600 hover:bg-primary-700 text-white p-4 rounded-full shadow-2xl transition-all duration-300 transform hover:scale-110">
+            ⬆️
+        </button>
+    </div>
 </body>
 </html>
